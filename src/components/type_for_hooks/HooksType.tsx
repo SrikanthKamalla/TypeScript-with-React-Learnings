@@ -3,6 +3,7 @@ import Counter from "./Counter";
 import LoggedIn from "./LoggedIn";
 import UserDetails from "./UserDetails";
 import UserContext from "../context_api/createContext";
+import UseRef from "./UseRef";
 
 const HooksType = () => {
   const user = useContext(UserContext);
@@ -13,9 +14,12 @@ const HooksType = () => {
       <LoggedIn />
       <UserDetails />
       <Counter />
-      <h1>
+      <h4>
         {user.name} {user.email}
-      </h1>
+      </h4>
+      <br />
+      <br />
+      <UseRef />
     </>
   );
 };

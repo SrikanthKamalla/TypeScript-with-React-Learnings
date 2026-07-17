@@ -1,10 +1,10 @@
 import UserContext from "./createContext";
 
-type ContexProverProps = {
+type ContextProviderProps = {
   children: React.ReactNode;
 };
 
-const ContextProvider = ({ children }: ContexProverProps) => {
+const ContextProvider = ({ children }: ContextProviderProps) => {
   const user = {
     name: "Srikanth",
     email: "srikanth@gmail.com",
